@@ -11,7 +11,6 @@ std::vector<Book>books;
 public:
 
 	//this is your read function. it fetches all of the books
-	
 	const std::vector<Book>& index() const;
 
 	//the save function
@@ -22,9 +21,6 @@ public:
 
 	//delete func
 	bool destroy(int index);
-
-
-
 
 
 };

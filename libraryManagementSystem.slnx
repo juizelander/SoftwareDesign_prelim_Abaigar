@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="libraryManagementSystem/libraryManagementSystem.vcxproj" />
+  <Project Path="libraryManagementSystem/libraryManagementSystem.vcxproj" Id="8bbd5270-c88e-48c1-bbf1-f349b21ae980" />
 </Solution>
